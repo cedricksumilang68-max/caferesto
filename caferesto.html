@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kanto 't Kape</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="caferesto.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Kanto 't Kape</a>
+  <ul class="nav-links">
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#about">Our Story</a></li>
+    <li><a href="#contact">Visit Us</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="steam-wrap">
+    <div class="steam"></div>
+    <div class="steam"></div>
+    <div class="steam"></div>
+  </div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Est. 2026 · Tumesting ka</span>
+    <h1 class="hero-title">Kape na mapapabayo ka<br>sa sobrang <em>sarap</em></h1>
+    <p class="hero-sub">Mapapa ungol ka sa sarap</p>
+    <a href="#menu" class="hero-cta">Explore our menu</a>
+    <div class="hero-hours">
+      <span>Mon – Fri &nbsp; <strong>7am – 8pm</strong></span>
+      <span>·</span>
+      <span>Sat – Sun &nbsp; <strong>8am – 9pm</strong></span>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <div class="menu-header">
+    <span class="section-label">What we serve</span>
+    <h2 class="section-title">Our menu</h2>
+    <p>Everything made fresh daily — from our slow-roasted beans to our house-baked pastries.</p>
+  </div>
+
+  <div class="menu-tabs">
+    <button class="tab-btn active" onclick="showTab('drinks', this)">Drinks</button>
+    <button class="tab-btn" onclick="showTab('food', this)">Food</button>
+    <button class="tab-btn" onclick="showTab('specials', this)">Specials</button>
+  </div>
+
+  <div id="drinks" class="menu-section active">
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Red Horse 1L</span><span class="menu-card-price">₱195</span></div>
+      <p class="menu-card-desc">Coffee After Banlaw</p>
+      <span class="menu-tag">Best Seller</span>
+      <button class="order-btn">Order Now</button>
+    </div>
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Matcha with Pure Ginebra</span><span class="menu-card-price">₱220</span></div>
+      <p class="menu-card-desc">Gin Puro Before S*x.</p>
+      <button class="order-btn">Order Now</button>
+    </div>
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Italian Spicy Coffee</span><span class="menu-card-price">₱175</span></div>
+      <p class="menu-card-desc">House-blended spice mix, steeped in whole milk. Warming, fragrant, and deeply comforting.</p>
+      <span class="menu-tag">Caffeine-free</span>
+      <button class="order-btn">Order Now</button>
+    </div>
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Cold Brew Tonic</span><span class="menu-card-price">₱210</span></div>
+      <p class="menu-card-desc">18-hour cold brew floated over sparkling tonic water with a squeeze of citrus peel.</p>
+      <button class="order-btn">Order Now</button>
+    </div>
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Matcha Latte</span><span class="menu-card-price">₱185</span></div>
+      <p class="menu-card-desc">Ceremonial-grade matcha whisked with warm oat milk. Earthy, smooth, and grounding.</p>
+      <span class="menu-tag">Vegan</span>
+      <button class="order-btn">Order Now</button>
+    </div>
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Hot Chocolate</span><span class="menu-card-price">₱165</span></div>
+      <p class="menu-card-desc">Rich dark cacao melted with steamed milk. Simple, indulgent, and made for slow days.</p>
+      <button class="order-btn">Order Now</button>
+    </div>
+  </div>
+
+  <div id="food" class="menu-section">
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Ricotta Toast</span><span class="menu-card-price">₱245</span></div>
+      <p class="menu-card-desc">Thick sourdough, whipped ricotta, honey drizzle, and a scatter of toasted walnuts.</p>
+      <span class="menu-tag">Vegetarian</span>
+      <button class="order-btn">Order Now</button>
+    </div>
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Smoked Salmon Bagel</span><span class="menu-card-price">₱320</span></div>
+      <p class="menu-card-desc">House-baked sesame bagel with cream cheese, capers, cucumber, and dill.</p>
+      <span class="menu-tag">Best Seller</span>
+      <button class="order-btn">Order Now</button>
+    </div>
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Soft Scrambled Eggs</span><span class="menu-card-price">₱285</span></div>
+      <p class="menu-card-desc">Farm-fresh eggs slow-cooked in butter, served with toasted brioche and chive cream.</p>
+      <button class="order-btn">Order Now</button>
+    </div>
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Granola Bowl</span><span class="menu-card-price">₱215</span></div>
+      <p class="menu-card-desc">House-made oat granola, coconut yogurt, seasonal fruit, and a drizzle of local honey.</p>
+      <span class="menu-tag">Vegan</span>
+      <button class="order-btn">Order Now</button>
+    </div>
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Croque Monsieur</span><span class="menu-card-price">₱295</span></div>
+      <p class="menu-card-desc">Gruyère-béchamel melted over ham and sourdough, toasted until golden and bubbling.</p>
+      <button class="order-btn">Order Now</button>
+    </div>
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Banana Walnut Muffin</span><span class="menu-card-price">₱120</span></div>
+      <p class="menu-card-desc">Baked fresh every morning. Moist, nutty, and just the right amount of sweet.</p>
+      <button class="order-btn">Order Now</button>
+    </div>
+  </div>
+
+  <div id="specials" class="menu-section">
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Brunch Board for Two</span><span class="menu-card-price">₱680</span></div>
+      <p class="menu-card-desc">A generous spread — eggs, pastries, seasonal fruit, jams, and two coffees of your choice.</p>
+      <span class="menu-tag">Weekends only</span>
+      <button class="order-btn">Order Now</button>
+    </div>
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Sunset Affogato</span><span class="menu-card-price">₱230</span></div>
+      <p class="menu-card-desc">A double shot of our darkest roast poured over vanilla gelato. Simple and perfect.</p>
+      <span class="menu-tag">After 3pm</span>
+      <button class="order-btn">Order Now</button>
+    </div>
+    <div class="menu-card">
+      <div class="menu-card-top"><span class="menu-card-name">Seasonal Tart</span><span class="menu-card-price">₱195</span></div>
+      <p class="menu-card-desc">Ask your server — our pastry chef changes the tart weekly based on what's freshest.</p>
+      <span class="menu-tag">Limited</span>
+      <button class="order-btn">Order Now</button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-visual">
+    <div class="about-img-placeholder">
+      <svg viewBox="0 0 320 400" xmlns="http://www.w3.org/2000/svg" width="85%" height="85%">
+        <!-- Cozy cafe illustration -->
+        <rect width="320" height="400" fill="#3B2314"/>
+        <!-- Window -->
+        <rect x="60" y="40" width="200" height="140" rx="4" fill="#5A3420" stroke="#D4884A" stroke-width="1.5"/>
+        <line x1="160" y1="40" x2="160" y2="180" stroke="#D4884A" stroke-width="1"/>
+        <line x1="60" y1="110" x2="260" y2="110" stroke="#D4884A" stroke-width="1"/>
+        <!-- Warm glow inside window -->
+        <rect x="64" y="44" width="93" height="63" fill="#6B3F24" opacity="0.7"/>
+        <rect x="163" y="44" width="93" height="63" fill="#6B3F24" opacity="0.7"/>
+        <rect x="64" y="113" width="93" height="63" fill="#6B3F24" opacity="0.5"/>
+        <rect x="163" y="113" width="93" height="63" fill="#6B3F24" opacity="0.7"/>
+        <!-- Table -->
+        <rect x="80" y="260" width="160" height="10" rx="2" fill="#8B5E3C"/>
+        <rect x="100" y="270" width="12" height="60" rx="2" fill="#7A4E30"/>
+        <rect x="208" y="270" width="12" height="60" rx="2" fill="#7A4E30"/>
+        <!-- Cup -->
+        <ellipse cx="140" cy="255" rx="22" ry="8" fill="#D4884A" opacity="0.3"/>
+        <rect x="120" y="218" width="40" height="37" rx="4" fill="#F2C48A"/>
+        <path d="M160 228 Q175 228 175 238 Q175 248 160 248" fill="none" stroke="#F2C48A" stroke-width="3"/>
+        <!-- Steam from cup -->
+        <path d="M133 215 Q130 205 134 195" fill="none" stroke="#F2C48A" stroke-width="1.5" opacity="0.4"/>
+        <path d="M140 213 Q137 200 141 188" fill="none" stroke="#F2C48A" stroke-width="1.5" opacity="0.3"/>
+        <path d="M147 215 Q150 203 146 193" fill="none" stroke="#F2C48A" stroke-width="1.5" opacity="0.4"/>
+        <!-- Plant -->
+        <rect x="240" y="230" width="20" height="30" rx="2" fill="#4A2C1A"/>
+        <ellipse cx="250" cy="218" rx="14" ry="14" fill="#7A8C6E"/>
+        <ellipse cx="240" cy="210" rx="10" ry="10" fill="#6A7C5E"/>
+        <ellipse cx="260" cy="210" rx="10" ry="10" fill="#8A9C7E"/>
+        <!-- Candle -->
+        <rect x="185" y="240" width="10" height="20" rx="1" fill="#FAF6F0"/>
+        <path d="M190 238 Q192 232 190 228 Q188 232 190 238" fill="#D4884A"/>
+        <!-- Text -->
+        <text x="160" y="360" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#F2C48A" opacity="0.7">The Hearthside</text>
+        <text x="160" y="378" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#F2C48A" opacity="0.4">est. 2012</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="about-text">
+    <span class="section-label">Our story</span>
+    <h2 class="section-title">A cafe built on<br>slow mornings</h2>
+    <p>The Hearthside was born from a simple belief: that a good cup of coffee and a warm seat can make anyone feel at home. We opened our doors in 2012 with a small menu, a secondhand espresso machine, and an obsession with doing things right.</p>
+    <p>Every bean we use is sourced from farms we've visited personally. Every pastry is made in-house before dawn. We haven't changed our philosophy since day one — just our skill at following it.</p>
+    <p>Come in, sit down, and stay a while. There's no rush here.</p>
+
+    <div class="about-stats">
+      <div>
+        <span class="about-stat-num">12+</span>
+        <span class="about-stat-label">Years open</span>
+      </div>
+      <div>
+        <span class="about-stat-num">6</span>
+        <span class="about-stat-label">Origin farms</span>
+      </div>
+      <div>
+        <span class="about-stat-num">Daily</span>
+        <span class="about-stat-label">Fresh bakes</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div>
+    <span class="section-label">Find us</span>
+    <h2 class="section-title">Visit us anytime</h2>
+    <p class="contact-desc">We'd love to have you. Walk in anytime, or make a reservation for groups of 6 or more.</p>
+
+    <div class="contact-detail">
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        </div>
+        <div>
+          <p class="contact-item-label">Address</p>
+          <p class="contact-item-value">0268 Zone II, Baliuag City, Bulacan</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div>
+          <p class="contact-item-label">Hours</p>
+          <p class="contact-item-value">Mon–Fri: 7am – 8pm<br>Sat–Sun: 8am – 9pm</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 12 19.79 19.79 0 0 1 1.07 3.4 2 2 0 0 1 3 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div>
+          <p class="contact-item-label">Phone</p>
+          <p class="contact-item-value">+63 935 2259 445</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First name</label>
+          <input type="text" placeholder="Maria">
+        </div>
+        <div class="form-group">
+          <label>Last name</label>
+          <input type="text" placeholder="Santos">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="you@email.com">
+      </div>
+      <div class="form-group">
+        <label>Occasion</label>
+        <select>
+          <option value="">Select one…</option>
+          <option>Table reservation</option>
+          <option>Private event</option>
+          <option>Catering inquiry</option>
+          <option>General question</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea rows="4" placeholder="Tell us how we can help…"></textarea>
+      </div>
+      <button type="submit" class="submit-btn">Send message</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#" class="footer-logo">Kanto 't Kape</a>
+  <p>© 2026 mapagmahal na kapehan.</p>
+  <p>IG: @cdrck.fxd</p>
+</footer>
+
+<script src="caferesto.js" defer></script>
+</body>
+</html>
